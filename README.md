@@ -1,4 +1,4 @@
-# Discord Nitro Generator Bot
+# Discord Obfuscator Bot
 ## how to start
 ### first get token from discord developer portal and add your bot to your server
 https://discord.com/developers/applications
