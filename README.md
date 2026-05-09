@@ -13,7 +13,7 @@ cd discord-lua-obfuscator-bot
 
 C:\Users\yourusername\discord-lua-obfuscator-bot
 ```
-### Fill in the tokens in the .env and fill in the necessary places in the index
+### fill in the necessary places in the index
 
 ### download the librarie
 ```bash
